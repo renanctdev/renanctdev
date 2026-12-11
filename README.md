@@ -28,6 +28,8 @@ Dev Full Stack Júnior, aberto a vagas de front, back ou full stack. Moro em Ube
 
 App Android em Kotlin que transforma dois celulares num kit de simulação de radiação. Um celular vira a fonte e fica mandando sinal por Bluetooth LE. O outro mede a força desse sinal e converte numa leitura em µSv/h, com os estalos de um contador Geiger.
 
+Nasceu num projeto da escola: a gente montou um escape room que precisava falar sobre radiação, e eu fiz o app pra simular um contador Geiger de um jeito mais real dentro da sala.
+
 - Cada estalo é gerado na hora, em momentos aleatórios, e fica mais rápido conforme o contador chega perto da fonte.
 - A tela imita um medidor de laboratório dos anos 80, com agulha, visor e chaves, tudo desenhado em Canvas.
 - Bluetooth e áudio usam só as APIs do Android, sem biblioteca de terceiros.
@@ -35,6 +37,8 @@ App Android em Kotlin que transforma dois celulares num kit de simulação de ra
 ### [PhoneFrame](https://github.com/renanctdev/phoneframe)
 
 App desktop em Electron pra abrir um site dentro da moldura de um celular ou tablet e gravar um vídeo de demonstração.
+
+Fiz porque precisava gravar tutoriais do FrameIA, meu outro projeto, com mockup de celular e que já saíssem editados, com zoom e movimento em vez de uma tela parada. Não achei ferramenta que fizesse as duas coisas juntas, então juntei a ideia de um mockup de celular com a de um gravador com zoom automático (essa parte veio do Recordly, que é open source) e montei o app com ajuda de IA.
 
 - São 25 aparelhos (iPhone, Galaxy, Pixel, iPad e outros), e o site recebe a largura, o User-Agent e o toque do aparelho escolhido.
 - A gravação já sai recortada no formato do celular, com o som do site.
