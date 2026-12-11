@@ -38,7 +38,7 @@ Nasceu num projeto da escola: a gente montou um escape room que precisava falar 
 
 App desktop em Electron pra abrir um site dentro da moldura de um celular ou tablet e gravar um vídeo de demonstração.
 
-Fiz porque precisava gravar tutoriais do FrameIA, meu outro projeto, com mockup de celular e que já saíssem editados, com zoom e movimento em vez de uma tela parada. Não achei ferramenta que fizesse as duas coisas juntas, então juntei a ideia de um mockup de celular com a de um gravador com zoom automático (essa parte veio do Recordly, que é open source) e montei o app com ajuda de IA.
+Fiz porque precisava gravar tutoriais do FrameIA, meu outro projeto, com mockup de celular e que já saíssem editados, com zoom e movimento em vez de uma tela parada. Não achei ferramenta que fizesse as duas coisas juntas, então juntei a ideia de um mockup de celular com a de um gravador com zoom automático (essa parte veio do Recordly, que é open source) num app só.
 
 - São 25 aparelhos (iPhone, Galaxy, Pixel, iPad e outros), e o site recebe a largura, o User-Agent e o toque do aparelho escolhido.
 - A gravação já sai recortada no formato do celular, com o som do site.
