@@ -6,11 +6,11 @@
   <a href="https://www.linkedin.com/in/renan-cassiano-teixeira-64950b424/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn"></a> <a href="mailto:renancteixeira19@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="E-mail"></a> <a href="https://wa.me/5534998562842"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="34" alt="WhatsApp"></a>
 </p>
 
-Moro em Uberlândia (MG). Em 2026 fiz três cursos no Senac: Programador Web, Front-End de Alta Performance e Back-End. Fora do curso eu faço meus próprios projetos, e os dois que mais gosto estão lá embaixo.
+Dev Full Stack Júnior, aberto a vagas de front, back ou full stack. Moro em Uberlândia (MG). Em 2026 fiz três cursos no Senac: Programador Web, Front-End de Alta Performance e Back-End. Fora do curso eu faço meus próprios projetos, e os dois que mais gosto estão lá embaixo.
 
 ## Tecnologias
 
-<img src="https://skillicons.dev/icons?i=php,js,html,css,kotlin,nodejs,electron,androidstudio,git&theme=dark" alt="PHP, JavaScript, HTML, CSS, Kotlin, Node.js, Electron, Android Studio e Git">
+<img src="https://skillicons.dev/icons?i=php,js,ts,html,css,react,nodejs,kotlin,electron,androidstudio,supabase,sqlite,git&theme=dark&perline=13" alt="PHP, JavaScript, TypeScript, HTML, CSS, React, Node.js, Kotlin, Electron, Android Studio, Supabase, SQLite e Git">
 
 <br>
 
