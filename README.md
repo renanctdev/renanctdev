@@ -10,7 +10,13 @@ Dev Full Stack Júnior, aberto a vagas de front, back ou full stack. Moro em Ube
 
 ## Tecnologias
 
-<img src="https://skillicons.dev/icons?i=php,js,ts,html,css,react,nodejs,kotlin,electron,androidstudio,supabase,sqlite,git&theme=dark&perline=13" alt="PHP, JavaScript, TypeScript, HTML, CSS, React, Node.js, Kotlin, Electron, Android Studio, Supabase, SQLite e Git">
+**Mais experiência**
+
+<img src="https://skillicons.dev/icons?i=js,php,html,css,mysql,supabase,git&theme=dark" alt="JavaScript, PHP, HTML, CSS, MySQL, Supabase e Git">
+
+**Explorando**
+
+<img src="https://skillicons.dev/icons?i=react,ts,kotlin,nodejs,electron,androidstudio,sqlite&theme=dark" alt="React, TypeScript, Kotlin, Node.js, Electron, Android Studio e SQLite">
 
 <br>
 
