@@ -6,22 +6,38 @@
   <a href="https://www.linkedin.com/in/renan-cassiano-teixeira-64950b424/">LinkedIn</a> · <a href="mailto:renancteixeira19@gmail.com">renancteixeira19@gmail.com</a>
 </p>
 
-Moro em Uberlândia (MG). Em 2026 fiz três cursos no Senac: Programador Web, Front-End de Alta Performance e Back-End. Fora do curso eu faço meus próprios projetos, como os dois primeiros da lista abaixo.
+Moro em Uberlândia (MG). Em 2026 fiz três cursos no Senac: Programador Web, Front-End de Alta Performance e Back-End. Fora do curso eu faço meus próprios projetos, e os dois que mais gosto estão lá embaixo.
 
-## Projetos
+## Tecnologias
 
-- [Simulador Geiger](https://github.com/renanctdev/geigersimulator) (Kotlin): app Android que usa dois celulares. Um vira a "fonte radioativa" e manda sinal por Bluetooth LE, o outro mede a força desse sinal e faz os estalos de um contador Geiger. O som é gerado na hora e o painel é todo desenhado em Canvas.
-- [PhoneFrame](https://github.com/renanctdev/phoneframe) (JavaScript, Electron): abre um site dentro da moldura de um celular ou tablet, com a largura e o User-Agent do aparelho, grava a tela e tem um editor com zoom automático nos toques. Exporta em MP4.
-- [Sistema Web de Clínica](https://github.com/projetofinalbe-collab/TarefaFinal_SistemaWebClinica) (PHP): trabalho final em grupo do curso de Back-End.
-- Cursos do Senac: [Programador Web](https://github.com/renanctdev/senac-programador-web), [Front-End de Alta Performance](https://github.com/renanctdev/senac-front-end-alta-performance) ([site no ar](https://renanctdev.github.io/senac-front-end-alta-performance/)) e [Back-End em PHP](https://github.com/renanctdev/senac-back-end-php), onde fiz a Pixel Store, uma loja com cadastro, login e produtos com foto.
+<img src="https://skillicons.dev/icons?i=php,js,html,css,kotlin,nodejs,electron,androidstudio,git&theme=dark" alt="PHP, JavaScript, HTML, CSS, Kotlin, Node.js, Electron, Android Studio e Git">
 
-## Contribuições
+<br>
 
 <img src="assets/contribuicoes.svg" width="100%" alt="Mapa de contribuições no GitHub no último ano, em tons de azul.">
 
-## O que eu uso
+## Projetos em destaque
 
-PHP, JavaScript, HTML e CSS nos projetos do Senac. Kotlin no Simulador Geiger, Electron e Node.js no PhoneFrame, e Git em tudo.
+### [Simulador Geiger](https://github.com/renanctdev/geigersimulator)
+
+App Android em Kotlin que transforma dois celulares num kit de simulação de radiação. Um celular vira a fonte e fica mandando sinal por Bluetooth LE. O outro mede a força desse sinal e converte numa leitura em µSv/h, com os estalos de um contador Geiger.
+
+- Cada estalo é gerado na hora, em momentos aleatórios, e fica mais rápido conforme o contador chega perto da fonte.
+- A tela imita um medidor de laboratório dos anos 80, com agulha, visor e chaves, tudo desenhado em Canvas.
+- Bluetooth e áudio usam só as APIs do Android, sem biblioteca de terceiros.
+
+### [PhoneFrame](https://github.com/renanctdev/phoneframe)
+
+App desktop em Electron pra abrir um site dentro da moldura de um celular ou tablet e gravar um vídeo de demonstração.
+
+- São 25 aparelhos (iPhone, Galaxy, Pixel, iPad e outros), e o site recebe a largura, o User-Agent e o toque do aparelho escolhido.
+- A gravação já sai recortada no formato do celular, com o som do site.
+- Depois de gravar, abre um editor com zoom automático nos lugares onde você tocou, cortes e texto, e exporta em MP4.
+
+### Outros
+
+- [Sistema Web de Clínica](https://github.com/projetofinalbe-collab/TarefaFinal_SistemaWebClinica) (PHP): trabalho final em grupo do curso de Back-End.
+- Cursos do Senac: [Programador Web](https://github.com/renanctdev/senac-programador-web), [Front-End de Alta Performance](https://github.com/renanctdev/senac-front-end-alta-performance) ([site no ar](https://renanctdev.github.io/senac-front-end-alta-performance/)) e [Back-End em PHP](https://github.com/renanctdev/senac-back-end-php), onde fiz a Pixel Store, uma loja com cadastro, login e produtos com foto.
 
 ## Agora
 
