@@ -1,4 +1,4 @@
-"""Gera assets/contribuicoes.svg a partir do gráfico público de contribuições do GitHub.
+"""Gera assets/contribuicoes-escuro.svg e assets/contribuicoes-claro.svg a partir do gráfico público de contribuições do GitHub.
 
 Uso: python scripts/contribuicoes.py renanctdev
 Só usa a biblioteca padrão do Python.
@@ -9,7 +9,17 @@ import re
 import sys
 import urllib.request
 
-CORES = ["#161d2a", "#22355a", "#33548f", "#5a86cc", "#a6c6f5"]
+# Duas versões, sem moldura: uma para o tema escuro do GitHub e outra para o claro.
+TEMAS = {
+    "escuro": {
+        "cores": ["#161d2a", "#22355a", "#33548f", "#5a86cc", "#a6c6f5"],
+        "forte": "#e6eaf2", "fraco": "#7d8697", "rodape": "#4b5568",
+    },
+    "claro": {
+        "cores": ["#ebeff5", "#c6d8f5", "#8fb3eb", "#4d82d1", "#1f56a8"],
+        "forte": "#1f2328", "fraco": "#59636e", "rodape": "#8c959f",
+    },
+}
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 FONTE = 'ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace'
 
@@ -34,7 +44,9 @@ def ler(pagina):
     return dias, total
 
 
-def svg(dias, total):
+def svg(dias, total, tema):
+    CORES = tema["cores"]
+    forte, fraco, rodape = tema["forte"], tema["fraco"], tema["rodape"]
     W, H = 860, 250
     cel, gap = 11, 3
     passo = cel + gap
@@ -67,17 +79,16 @@ def svg(dias, total):
     legenda.append(f'<text x="{lx + 5 * passo + 6}" y="{y0 + 7 * passo + 30}" class="dia">mais</text>')
     total_txt = f"{total:,}".replace(",", ".") if total is not None else str(sum(1 for _, n in dias if n))
     icone = (
-        '<g fill="none" stroke="#7d8697" stroke-width="1.6" stroke-linejoin="round">'
+        f'<g fill="none" stroke="{fraco}" stroke-width="1.6" stroke-linejoin="round">'
         '<rect x="30" y="34" width="5" height="10"/><rect x="37" y="28" width="5" height="16"/><rect x="44" y="31" width="5" height="13"/></g>'
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
 <title id="t">Contribuições no GitHub</title>
 <desc id="d">{html.escape(total_txt)} contribuições no último ano, em um mapa de calor azul com uma célula por dia.</desc>
-<style>.tt{{font:700 17px {FONTE};fill:#e6eaf2}}.tot{{font:500 13px {FONTE};fill:#7d8697}}.tot b{{fill:#e6eaf2}}.mes,.dia{{font:500 10.5px {FONTE};fill:#7d8697}}.ft{{font:500 11px {FONTE};fill:#4b5568}}</style>
-<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="#07090d" stroke="#1a2130" stroke-width="1.5"/>
+<style>.tt{{font:700 17px {FONTE};fill:{forte}}}.tot{{font:500 13px {FONTE};fill:{fraco}}}.mes,.dia{{font:500 10.5px {FONTE};fill:{fraco}}}.ft{{font:500 11px {FONTE};fill:{rodape}}}</style>
 {icone}
 <text x="60" y="44" class="tt">Contribuições</text>
-<text x="{W - 30}" y="44" class="tot" text-anchor="end"><tspan fill="#e6eaf2" font-weight="700">{total_txt}</tspan> no último ano</text>
+<text x="{W - 30}" y="44" class="tot" text-anchor="end"><tspan fill="{forte}" font-weight="700">{total_txt}</tspan> no último ano</text>
 {''.join(partes)}
 <text x="30" y="{y0 + 7 * passo + 30}" class="ft">últimas {semanas} semanas · atualizado em {dt.date.today().strftime('%d/%m/%Y')}</text>
 {''.join(legenda)}
@@ -90,8 +101,9 @@ def main():
     dias, total = ler(baixar(usuario))
     if not dias:
         sys.exit("Não achei os dias no gráfico de contribuições. O GitHub pode ter mudado a página.")
-    with open("assets/contribuicoes.svg", "w", encoding="utf-8") as f:
-        f.write(svg(dias, total))
+    for nome, tema in TEMAS.items():
+        with open(f"assets/contribuicoes-{nome}.svg", "w", encoding="utf-8") as f:
+            f.write(svg(dias, total, tema))
     print(f"{len(dias)} dias, total {total}")
 
 

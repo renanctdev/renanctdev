@@ -62,7 +62,10 @@ App que roda no meu computador e encontra negócios de Uberlândia com presença
 
 <br>
 
-<img src="assets/contribuicoes.svg" width="100%" alt="Mapa de contribuições no GitHub no último ano, em tons de azul.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribuicoes-escuro.svg">
+  <img src="assets/contribuicoes-claro.svg" width="100%" alt="Mapa de contribuições no GitHub no último ano, em tons de azul.">
+</picture>
 
 ## Agora
 
