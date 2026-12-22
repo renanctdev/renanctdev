@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/renan-cassiano-teixeira-64950b424/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn"></a> <a href="mailto:renancteixeira19@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="E-mail"></a> <a href="https://wa.me/5534998562842"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="34" alt="WhatsApp"></a>
+  <a href="https://www.linkedin.com/in/renanctdev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn"></a> <a href="mailto:renancteixeira19@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="E-mail"></a> <a href="https://wa.me/5534998562842"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="34" alt="WhatsApp"></a>
 </p>
 
 Dev Full Stack Júnior, aberto a vagas de front, back ou full stack. Moro em Uberlândia (MG). Em 2026 fiz três cursos no Senac: Programador Web, Front-End de Alta Performance e Back-End. Fora do curso eu faço meus próprios projetos.
