@@ -39,7 +39,7 @@ Eu já gostava de design e fazia telas no Figma, mas elas ficavam só no Figma. 
 
 ### [Back-End em PHP](https://github.com/renanctdev/senac-back-end-php) · set a out/2026
 
-O meu preferido. Começamos com muito exercício de lógica de programação, depois PHP (formulário, funções, laços) e banco de dados com bem mais profundidade. Peguei a loja gamer que tinha feito no Front-End e dei um back-end para ela: cadastro e login de usuário, catálogo vindo do servidor e cadastro de produto com foto. No README do projeto deixei anotado o que ainda quero melhorar, como trocar os arquivos de texto por banco de dados e guardar a senha com hash.
+O meu preferido. Começamos com muito exercício de lógica de programação, depois PHP (formulário, funções, laços) e banco de dados com bem mais profundidade. Peguei a loja gamer que tinha feito no Front-End e dei um back-end para ela: cadastro e login de usuário, catálogo vindo do servidor e cadastro de produto com foto. No README do projeto deixei anotado o que ainda quero melhorar, como trocar os arquivos de texto por banco de dados e usar sessão no login.
 
 ### [Sistema Web de Clínica](https://github.com/projetofinalbe-collab/TarefaFinal_SistemaWebClinica) · projeto final do Back-End
 
@@ -49,7 +49,7 @@ Um sistema de clínica em PHP e MySQL, feito por um grupo de seis pessoas, com c
 
 ### [FrameIA](https://github.com/renanctdev/frameia-vitrine)
 
-Estúdio de fotos de moda com IA, para lojas pequenas e médias que não têm modelo, fotógrafo nem cenário. A loja envia o cenário e as roupas e recebe a foto com a roupa no corpo de um modelo. Está no ar e já testei com lojistas de Uberlândia. O código é privado; o link leva às telas e às decisões do projeto.
+Estúdio de fotos de moda com IA, para lojas pequenas e médias que não têm modelo, fotógrafo nem cenário. A loja envia o cenário e as roupas e recebe a foto com a roupa no corpo de um modelo. O site está no ar, mas a geração de fotos está pausada por enquanto. Já testei com lojistas de Uberlândia. O código é privado; o link leva às telas e às decisões do projeto.
 
 ### [Radar](https://github.com/renanctdev/radar-vitrine)
 
