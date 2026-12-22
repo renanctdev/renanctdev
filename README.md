@@ -39,7 +39,7 @@ Eu já gostava de design e fazia telas no Figma, mas elas ficavam só no Figma. 
 
 ### [Back-End em PHP](https://github.com/renanctdev/senac-back-end-php) · set a out/2026
 
-O meu preferido. Começamos com muito exercício de lógica de programação, depois PHP (formulário, funções, laços) e banco de dados com bem mais profundidade. Peguei a loja gamer que tinha feito no Front-End e dei um back-end para ela: cadastro e login de usuário, catálogo vindo do servidor e cadastro de produto com foto. No README do projeto deixei anotado o que ainda quero melhorar, como trocar os arquivos de texto por banco de dados e usar sessão no login.
+O meu preferido. Começamos com muito exercício de lógica de programação, depois PHP (formulário, funções, laços) e banco de dados com bem mais profundidade. Peguei a loja gamer que tinha feito no Front-End e dei um back-end para ela: cadastro e login de usuário com sessão, catálogo vindo do servidor e cadastro de produto com foto. No README do projeto deixei anotado o que ainda quero melhorar, como trocar os arquivos de texto por banco de dados.
 
 ### [Sistema Web de Clínica](https://github.com/projetofinalbe-collab/TarefaFinal_SistemaWebClinica) · projeto final do Back-End
 
